@@ -1,0 +1,23 @@
+.register-wrapper {
+  min-height: 90vh; /* زودنا الارتفاع شوية عشان الفورم أطول */
+  padding: 40px 20px;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 20px;
+}
+
+.input-group-text {
+  border-radius: 10px 0 0 10px;
+}
+
+.form-control {
+  border-radius: 0 10px 10px 0;
+  padding: 12px;
+}
+
+.btn-primary {
+  transition: all 0.3s ease;
+}

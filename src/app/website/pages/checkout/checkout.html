@@ -1,0 +1,57 @@
+<div class="container my-5">
+  <div class="row">
+    <div class="col-md-7">
+      <div class="card shadow-sm border-0 p-4 rounded-4">
+        <h3 class="fw-bold mb-4 text-primary">Shipping Information 🚚</h3>
+        <form [formGroup]="checkoutForm">
+          <div class="mb-3">
+            <label class="form-label fw-bold small">Full Address</label>
+            <textarea
+              formControlName="shipping_address"
+              class="form-control rounded-3"
+              rows="3"
+              placeholder="Street, Building, Apartment..."
+            ></textarea>
+          </div>
+          <div class="mb-4">
+            <label class="form-label fw-bold small">Phone Number</label>
+            <input
+              type="text"
+              formControlName="phone_number"
+              class="form-control rounded-3"
+              placeholder="01xxxxxxxxx"
+            />
+          </div>
+          <button
+            type="button"
+            (click)="confirmOrder()"
+            [disabled]="isSubmitting || checkoutForm.invalid"
+            class="btn btn-primary"
+          >
+            {{ isSubmitting ? 'Processing...' : 'Confirm Order' }}
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="col-md-5">
+      <div class="card shadow-sm border-0 p-4 rounded-4 bg-light">
+        <h4 class="fw-bold mb-3">Order Summary</h4>
+        <hr />
+        @for (item of cartItems; track item.product_id) {
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <span class="small">{{ item.product_id.name }} (x{{ item.quantity }})</span>
+            <span class="fw-bold small">{{
+              item.price_at_addition * item.quantity | currency: 'EGP'
+            }}</span>
+          </div>
+        }
+        <hr />
+        <div class="d-flex justify-content-between">
+          <span class="fw-bold">Total Amount:</span>
+          <span class="fw-bold text-primary">{{ getTotalAmount() | currency: 'EGP' }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

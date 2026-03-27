@@ -1,0 +1,43 @@
+<div class="container mt-4">
+  <h2 class="fw-bold mb-4">📊 Business Overview</h2>
+
+  <div class="row g-4">
+    <div class="col-md-3">
+      <div class="card border-0 shadow-sm bg-primary text-white p-3">
+        <small>Total Revenue</small>
+        <h3 class="fw-bold">{{ stats.totalRevenue | currency }}</h3>
+        <i class="bi bi-cash-stack position-absolute end-0 bottom-0 m-3 opacity-50 fs-1"></i>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card border-0 shadow-sm bg-warning text-dark p-3">
+        <small>Pending Orders</small>
+        <h3 class="fw-bold">{{ stats.pendingOrders }}</h3>
+        <i class="bi bi-clock-history position-absolute end-0 bottom-0 m-3 opacity-50 fs-1"></i>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card border-0 shadow-sm bg-success text-white p-3">
+        <small>Completed Sales</small>
+        <h3 class="fw-bold">{{ stats.completedOrders }}</h3>
+        <i class="bi bi-check-circle position-absolute end-0 bottom-0 m-3 opacity-50 fs-1"></i>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card border-0 shadow-sm bg-dark text-white p-3">
+        <small>Total Orders</small>
+        <h3 class="fw-bold">{{ stats.totalOrders }}</h3>
+        <i class="bi bi-cart4 position-absolute end-0 bottom-0 m-3 opacity-50 fs-1"></i>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-5 text-center">
+    <button routerLink="/admin/orders" class="btn btn-outline-primary btn-lg px-5 rounded-pill">
+      Manage All Orders <i class="bi bi-arrow-right"></i>
+    </button>
+  </div>
+</div>

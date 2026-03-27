@@ -1,0 +1,18 @@
+.table thead th {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #777;
+}
+
+.badge {
+  font-weight: 500;
+  font-size: 0.8rem;
+}
+
+.bg-success-subtle { background-color: #d1e7dd !important; }
+.bg-warning-subtle { background-color: #fff3cd !important; }
+
+.btn-light:hover {
+  background-color: #e9ecef;
+}

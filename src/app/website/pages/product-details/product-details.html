@@ -1,0 +1,44 @@
+<div class="container py-5 mt-5">
+  <div class="row">
+    <div class="col-md-6 mb-4">
+      <div class="product-image-container p-3 bg-light rounded-5 text-center">
+        <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=800" class="img-fluid" alt="Product">
+      </div>
+    </div>
+
+    <div class="col-md-6 ps-md-5">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a routerLink="/shop">Shop</a></li>
+          <li class="breadcrumb-item active">T-shirts</li>
+        </ol>
+      </nav>
+
+      <h1 class="fw-bold mb-2">Premium White T-Shirt</h1>
+      <h3 class="text-primary fw-bold mb-4">EGP 299.00</h3>
+      
+      <p class="text-muted mb-4">
+        Made from 100% premium cotton. This essential piece offers a perfect fit for a clean, minimal look. 
+        Highly breathable and perfect for summer layers.
+      </p>
+
+      <div class="mb-4">
+        <h6 class="fw-bold">Select Size</h6>
+        <div class="d-flex gap-2 mt-2">
+          @for (size of ['S', 'M', 'L', 'XL']; track size) {
+            <button class="btn btn-outline-dark rounded-circle size-btn">{{size}}</button>
+          }
+        </div>
+      </div>
+
+      <div class="d-grid gap-2 d-md-flex mt-5">
+        <button class="btn btn-dark btn-lg px-5 py-3 rounded-pill flex-grow-1">
+          <i class="bi bi-cart-plus me-2"></i> Add to Cart
+        </button>
+        <button class="btn btn-outline-danger btn-lg px-4 rounded-pill">
+          <i class="bi bi-heart"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,39 @@
+.table thead th {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: #6c757d;
+  letter-spacing: 0.5px;
+}
+
+.table tbody tr {
+  transition: 0.2s;
+}
+
+.table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.badge {
+  font-weight: 500;
+  font-size: 0.75rem;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #0d6efd;
+    color: white;
+}
+
+
+.modal-content {
+  background-color: #ffffff;
+}
+
+.form-control:focus, .form-select:focus {
+  box-shadow: none;
+  background-color: #fff !important;
+  border: 1px solid #0d6efd !important;
+}
+
+.modal-header .btn-close {
+  box-shadow: none;
+}

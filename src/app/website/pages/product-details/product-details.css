@@ -1,0 +1,22 @@
+.product-image-container img {
+  max-height: 500px;
+  object-fit: contain;
+}
+
+.size-btn {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.size-btn:hover, .size-btn:focus {
+  background-color: #000;
+  color: #fff;
+}
+
+.pointer {
+  cursor: pointer;
+}

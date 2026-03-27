@@ -1,0 +1,17 @@
+/* بدل .active لوحدها، حدد إنها لازم تكون جوه الـ nav-item */
+.navbar-nav .nav-item .nav-link.active {
+    color: #0d6efd !important;
+    font-weight: 600;
+}
+.badge {
+    padding: 0.4em 0.6em;
+    border: 2px solid white; /* عشان يبرز فوق الأيقونة */
+}
+
+.nav-link i {
+    transition: transform 0.2s;
+}
+
+.nav-link:hover i {
+    transform: scale(1.1);
+}

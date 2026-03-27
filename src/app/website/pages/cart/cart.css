@@ -1,0 +1,19 @@
+.table thead th {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #6c757d;
+}
+
+.card {
+  transition: none;
+}
+
+.input-group {
+  background: #eee;
+  border-radius: 8px;
+}
+
+.input-group input {
+  background: transparent;
+}
